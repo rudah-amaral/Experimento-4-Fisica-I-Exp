@@ -1,0 +1,280 @@
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-antes.dat" using 1:2:6 yerrors
+        format = x:z:s
+        #datapoints = 11
+function used for fitting: Ax_antes(x)
+	Ax_antes(x) = Avx_antes*x + Ax0_antes
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Avx_antes     Ax0_antes    
+   0 4.3457386192e+03   0.00e+00  1.80e-01    1.000000e+00   1.000000e+00
+   4 5.3853642261e-01  -5.20e-02  1.80e-05    4.186656e+02  -2.412323e+00
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.538536
+rel. change during last iteration : -5.19591e-07
+
+degrees of freedom    (FIT_NDF)                        : 9
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.244617
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0598374
+p-value of the Chisq distribution (FIT_P)              : 0.999958
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Avx_antes       = 418.666          +/- 2.799        (0.6685%)
+Ax0_antes       = -2.41232         +/- 0.5519       (22.88%)
+
+correlation matrix of the fit parameters:
+                Avx_an Ax0_an 
+Avx_antes       1.000 
+Ax0_antes      -0.845  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-antes.dat" using 1:3:6 yerrors
+        format = x:z:s
+        #datapoints = 11
+function used for fitting: Ay_antes(x)
+	Ay_antes(x) = Avy_antes*x + Ay0_antes
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Avy_antes     Ay0_antes    
+   0 2.1329968531e+00   0.00e+00  1.80e-01    1.000000e+00   1.000000e+00
+   3 1.8807923283e-01  -1.07e-01  1.80e-04    5.738280e-01  -6.103272e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 0.188079
+rel. change during last iteration : -1.07344e-06
+
+degrees of freedom    (FIT_NDF)                        : 9
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.14456
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0208977
+p-value of the Chisq distribution (FIT_P)              : 1
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Avy_antes       = 0.573828         +/- 1.654        (288.2%)
+Ay0_antes       = -0.610327        +/- 0.3262       (53.44%)
+
+correlation matrix of the fit parameters:
+                Avy_an Ay0_an 
+Avy_antes       1.000 
+Ay0_antes      -0.845  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-depois.dat" using 1:2:6 yerrors
+        format = x:z:s
+        #datapoints = 9
+function used for fitting: Ax_depois(x)
+	Ax_depois(x) = Avx_depois*x + Ax0_depois
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Avx_depois    Ax0_depois   
+   0 1.6981998246e+04   0.00e+00  1.98e-01    1.000000e+00   1.000000e+00
+   4 1.1438936727e-01  -9.49e-01  1.98e-05    2.111997e+02   6.870871e+01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.114389
+rel. change during last iteration : -9.49087e-06
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.127833
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0163413
+p-value of the Chisq distribution (FIT_P)              : 0.999996
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Avx_depois      = 211.2            +/- 1.981        (0.9378%)
+Ax0_depois      = 68.7087          +/- 1.005        (1.462%)
+
+correlation matrix of the fit parameters:
+                Avx_de Ax0_de 
+Avx_depois      1.000 
+Ax0_depois     -0.986  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-depois.dat" using 1:3:6 yerrors
+        format = x:z:s
+        #datapoints = 9
+function used for fitting: Ay_depois(x)
+	Ay_depois(x) = Avy_depois*x + Ay0_depois
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Avy_depois    Ay0_depois   
+   0 1.0261503655e+03   0.00e+00  1.98e-01    1.000000e+00   1.000000e+00
+   4 3.8762766667e-01  -5.90e-01  1.98e-05   -2.187072e+02   7.256409e+01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.387628
+rel. change during last iteration : -5.90216e-06
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.23532
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0553754
+p-value of the Chisq distribution (FIT_P)              : 0.999763
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Avy_depois      = -218.707         +/- 3.646        (1.667%)
+Ay0_depois      = 72.5641          +/- 1.85         (2.549%)
+
+correlation matrix of the fit parameters:
+                Avy_de Ay0_de 
+Avy_depois      1.000 
+Ay0_depois     -0.986  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-antes.dat" using 1:4:6 yerrors
+        format = x:z:s
+        #datapoints = 11
+function used for fitting: Bx_antes(x)
+	Bx_antes(x) = Bvx_antes*x + Bx0_antes
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Bvx_antes     Bx0_antes    
+   0 1.6887224613e+04   0.00e+00  1.80e-01    1.000000e+00   1.000000e+00
+   4 1.1119938043e-01  -7.35e-04  1.80e-05    4.696437e+00   1.571096e+02
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.111199
+rel. change during last iteration : -7.35113e-09
+
+degrees of freedom    (FIT_NDF)                        : 9
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.111155
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0123555
+p-value of the Chisq distribution (FIT_P)              : 1
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Bvx_antes       = 4.69644          +/- 1.272        (27.08%)
+Bx0_antes       = 157.11           +/- 0.2508       (0.1596%)
+
+correlation matrix of the fit parameters:
+                Bvx_an Bx0_an 
+Bvx_antes       1.000 
+Bx0_antes      -0.845  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-antes.dat" using 1:5:6 yerrors
+        format = x:z:s
+        #datapoints = 11
+function used for fitting: By_antes(x)
+	By_antes(x) = Bvy_antes*x + By0_antes
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Bvy_antes     By0_antes    
+   0 4.5078933498e+02   0.00e+00  1.80e-01    1.000000e+00   1.000000e+00
+   4 5.8225335621e-02  -9.91e-05  1.80e-05   -6.460667e-01   2.687861e+01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.0582253
+rel. change during last iteration : -9.91084e-10
+
+degrees of freedom    (FIT_NDF)                        : 9
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.0804331
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.00646948
+p-value of the Chisq distribution (FIT_P)              : 1
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Bvy_antes       = -0.646067        +/- 0.9203       (142.4%)
+By0_antes       = 26.8786          +/- 0.1815       (0.6752%)
+
+correlation matrix of the fit parameters:
+                Bvy_an By0_an 
+Bvy_antes       1.000 
+By0_antes      -0.845  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-depois.dat" using 1:4:6 yerrors
+        format = x:z:s
+        #datapoints = 9
+function used for fitting: Bx_depois(x)
+	Bx_depois(x) = Bvx_depois*x + Bx0_depois
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Bvx_depois    Bx0_depois   
+   0 1.6386169340e+04   0.00e+00  1.98e-01    1.000000e+00   1.000000e+00
+   4 1.1816050783e-01  -1.08e-02  1.98e-05    8.476101e+01   1.296446e+02
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.118161
+rel. change during last iteration : -1.07533e-07
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.129923
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0168801
+p-value of the Chisq distribution (FIT_P)              : 0.999996
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Bvx_depois      = 84.761           +/- 2.013        (2.375%)
+Bx0_depois      = 129.645          +/- 1.021        (0.7878%)
+
+correlation matrix of the fit parameters:
+                Bvx_de Bx0_de 
+Bvx_depois      1.000 
+Bx0_depois     -0.986  1.000 
+
+
+*******************************************************************************
+Fri Nov 28 23:17:19 2025
+
+
+FIT:    data read from "massas-diferentes-colisão-indireta-depois.dat" using 1:5:6 yerrors
+        format = x:z:s
+        #datapoints = 9
+function used for fitting: By_depois(x)
+	By_depois(x) = Bvy_depois*x + By0_depois
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   Bvy_depois    By0_depois   
+   0 1.1371656457e+03   0.00e+00  1.98e-01    1.000000e+00   1.000000e+00
+   4 9.8428720069e-02  -4.46e-01  1.98e-05    1.081759e+02  -8.583613e+00
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.0984287
+rel. change during last iteration : -4.45905e-06
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.11858
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0140612
+p-value of the Chisq distribution (FIT_P)              : 0.999998
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+Bvy_depois      = 108.176          +/- 1.837        (1.698%)
+By0_depois      = -8.58361         +/- 0.9321       (10.86%)
+
+correlation matrix of the fit parameters:
+                Bvy_de By0_de 
+Bvy_depois      1.000 
+By0_depois     -0.986  1.000 
